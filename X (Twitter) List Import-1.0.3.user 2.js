@@ -411,6 +411,8 @@
                 top: 80px;
                 right: 20px;
                 width: 320px;
+                min-height: 640px;
+                box-sizing: border-box;
                 background: rgba(255, 255, 255, 0.95);
                 backdrop-filter: blur(12px);
                 border: 1px solid rgba(29, 161, 242, 0.2);
@@ -440,7 +442,7 @@
             
             #x-list-adder-panel textarea {
                 width: 100%;
-                height: 90px;
+                height: 180px;
                 border: 2px solid #e1e8ed;
                 border-radius: 12px;
                 padding: 12px;
@@ -529,7 +531,8 @@
                 border-left: 3px solid #1da1f2;
                 white-space: pre-line;
                 word-wrap: break-word;
-                max-height: 120px;
+                min-height: 240px;
+                max-height: 240px;
                 overflow-y: auto;
             }
             
